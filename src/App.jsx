@@ -40,8 +40,8 @@ const projects = [
     description:
       "A Django-based application designed to manage milk collection records and daily dairy operations.",
     technologies: ["Python", "Django", "HTML", "CSS", "JavaScript"],
-    github: "",
-    demo: ""
+    github: "https://github.com/kannajyothisivaprasad-lab/Milk-Management-System",
+    demo: "https://kannasrinu.pythonanywhere.com/register"
   }
 ];
 
